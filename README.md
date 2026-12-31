@@ -23,7 +23,7 @@ A referência de cada volume está na seção “Como citar” do site e no vers
 
 1. Coloque os arquivos na raiz do repositório, substituindo os existentes. Mantenha `autor.jpg`, `hipotrocoide.svg` (desenho da abertura), `compartilhar.jpg` (imagem da prévia do link) e a pasta `capas` ao lado de `index.html`.
 2. Confira os nomes dos arquivos PDF, respeitando maiúsculas e minúsculas.
-3. Envie os arquivos ao repositório e configure o GitHub Pages para publicar a raiz da branch desejada. A publicação é manual.
+3. Envie os arquivos ao repositório e configure o GitHub Pages para publicar a raiz da branch desejada. A publicação é manual. Ao mudar `style.css`, troque também o número depois de `style.css?v=` em `index.html`, para os navegadores carregarem o estilo novo.
 
 Para testar localmente, abra `index.html` em um navegador. Os links apontam para arquivos relativos à raiz do site.
 
